@@ -1,3 +1,6 @@
+* [WBSelector](#WBSelector)
+* [EventCollector](#EventCollector)
+
 # WBSelector
 
 Indicates mouse hovering document element with graphical interface and animation.
@@ -50,6 +53,9 @@ Parameter | Description
 :- | :-
 switchMode: Function | Function which will be executed after selection loading.
 
+[Go to top](#)
+
+
 
 # EventCollector
 
@@ -82,3 +88,5 @@ reference: any | Event callback reference.
 
 ### clearEvent(): void
 > Removes all event listeners from each target.
+
+[Go to top](#)
