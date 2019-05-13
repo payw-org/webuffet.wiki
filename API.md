@@ -37,19 +37,19 @@ triggerTimeout: number | Timeout value until triggers selector.
 
 ### start(): void
 
-> Starts selector functioning.
+Starts selector functioning.
 
 ### stop(): void
 
-> Stops selector functioning.
+Stops selector functioning.
 
 ### setBoundingRectPos(): void
 
-> Draws selection UI around the hovering element.
+Draws selection UI around the hovering element.
 
 ### whenScanningCompleted(switchMode: Function): void
 
-> Executes input callback function after progress bar transition ends.
+Executes input callback function after progress bar transition ends.
 
 Parameter | Description
 :- | :-
@@ -80,7 +80,7 @@ collection: Array\<EventInfo\> | Stores all event listeners information.
 ## Methods
 
 ### attachEvent(target: Window|Document|HTMLElement, eventName: string, reference: any): void
-> Adds event listener and stores the information.
+Adds event listener and stores the information.
 
 Parameter | Description
 :- | :-
@@ -89,6 +89,6 @@ eventName: string | Event name.
 reference: any | Event callback reference.
 
 ### clearEvent(): void
-> Removes all event listeners from each target.
+Removes all event listeners from each target.
 
 [Go to top](#)
