@@ -17,7 +17,7 @@ console.log(a)
 ### Use single quotes(' ') for the strings.
 ```ts
 let str = 'WEBuffet'
-`Let's download ${str}` // if variable mixing is needed, use backticks
+`Let's download ${str}` // if variable mixing is needed, using backticks is recommended
 ```
 
 ### To enhance the readability, add whitespaces whenever it is possible.
