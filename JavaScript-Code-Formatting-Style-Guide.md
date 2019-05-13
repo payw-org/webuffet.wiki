@@ -14,7 +14,7 @@ console.log(a)
 ;[1, 2, a].forEach(value => {}) // for the special cases, add a semicolon at the front of the line
 ```
 
-### Use single quote(' ') for the strings.
+### Use single quotes(' ') for the strings.
 ```ts
 let str = 'WEBuffet'
 `Let's download ${str}` // if variable mixing is needed, use backticks
